@@ -50,7 +50,9 @@ For renewals, keep Hydra Forge running (you can close the window) and the phone 
 
 ## Updating Hydra Forge
 
-Download the new DMG, quit the app (`⌘Q`), drag the new one into Applications and press **Replace**. Your account, phones and apps stay. macOS may ask for **Open Anyway** and your keychain password again: enter it and press **Always Allow**.
+From version 1.1.0 it updates itself: it finds a new version at launch or after sleep, installs it and restarts. If you are busy at that moment, an **Update Hydra Forge** button appears at the bottom left. You can turn this off in Settings. Your account, phones and apps stay. After an update macOS may ask for your keychain password once: enter it and press **Always Allow**.
+
+Versions 1.0.1 and older need one manual update: download the new DMG, quit the app (`⌘Q`), drag the new one into Applications and press **Replace**. macOS may ask for **Open Anyway** again.
 
 ## Questions
 
@@ -75,7 +77,7 @@ Unlock the screen: a sleeping iPhone leaves the network. Still missing? Check th
 <details>
 <summary><b>Where does my Apple ID go?</b></summary>
 
-To Apple, to sign in. Your password and certificate are not sent to us. Signing in also uses a third-party anisette server, <code>ani.iloader.app</code>, which you can change in Settings. If you add a catalog, its owner sees your IP address, like any website.
+To Apple, to sign in. Your password and certificate are not sent to us. Signing in also uses a third-party anisette server, <code>ani.iloader.app</code>, which you can change in Settings. If you add a catalog, its owner sees your IP address, like any website. The app looks for new versions on GitHub and sends nothing about you.
 </details>
 
 <details>
